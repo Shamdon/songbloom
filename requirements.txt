@@ -9,7 +9,7 @@ nltk==3.8.1
 omegaconf==2.2.0
 torch==2.2.0
 torchaudio==2.2.0
-transformers==4.44.1
+transformers==5.0.0rc3
 einops==0.8.0
 spacy==3.7.4
 num2words==0.5.13
